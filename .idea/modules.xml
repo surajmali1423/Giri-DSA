@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/Arrays/Arrays.iml" filepath="$PROJECT_DIR$/Arrays/Arrays.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Chapter-1/Chapter-1.iml" filepath="$PROJECT_DIR$/Chapter-1/Chapter-1.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/Giri-DSA.iml" filepath="$PROJECT_DIR$/.idea/Giri-DSA.iml" />
+      <module fileurl="file://$PROJECT_DIR$/String.iml" filepath="$PROJECT_DIR$/String.iml" />
+    </modules>
+  </component>
+</project>
